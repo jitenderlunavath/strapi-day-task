@@ -1,4 +1,4 @@
-# Strapi Internship Task – Local Setup
+# Strapi Local Setup
 
 This repository contains the work completed for the internship onboarding task, including cloning the Strapi repository, running Strapi locally, starting the Admin Panel, creating a sample content type, pushing changes to GitHub.
 
