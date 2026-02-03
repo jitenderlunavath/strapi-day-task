@@ -77,4 +77,4 @@ git add .
 git commit -m "Strapi local setup + Product content type"
 git push -u origin strapi-setup
 ```
-A Pull Request was then created for review.
+A Pull Request was then created.
